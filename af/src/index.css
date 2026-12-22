@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+body{@apply bg-emerald-50 text-emerald-950 dark:bg-emerald-950 dark:text-emerald-50;font-family:ui-rounded,system-ui,sans-serif}
+.card{@apply rounded-2xl bg-white p-4 dark:bg-emerald-900}
+.btn{@apply min-h-11 rounded-xl bg-emerald-800 px-4 font-semibold text-white dark:bg-lime-300 dark:text-emerald-950}
+.alt{@apply min-h-11 min-w-11 rounded-xl border border-emerald-700/30 px-3}
+input,textarea,select{@apply w-full min-h-11 rounded-lg border border-emerald-700/30 bg-transparent px-2 text-base}
+input[type=checkbox]{@apply w-6 min-h-6 accent-emerald-600}
+input[type=range]{@apply accent-emerald-600}
